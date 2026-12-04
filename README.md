@@ -12,3 +12,10 @@ Desenvolver uma página web utilizando HTML e Tailwind CSS, aplicando conceitos 
 
 ## Visualização
 Para visualizar o projeto, basta abrir o arquivo `index.html` em um navegador.
+
+
+
+## Acesso ao projeto
+
+**Projeto publicado no GitHub Pages:**
+https://enricoantonini.github.io/fase-4-Atividade--muito-estilo-sem-sofrimento-rede-social-desenvolvedores/
